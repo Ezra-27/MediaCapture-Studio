@@ -15,3 +15,7 @@ A browser-based voice and video recording application .
  - CSS
  - JavaScript
  - MediaRecorder API
+
+ ## Project Status
+
+ version 1.0 - Intial development.
